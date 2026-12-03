@@ -1,25 +1,55 @@
-# Arabseed Downloader for Android
+# Downseed
 
-A compact Android app for downloading movies and series episodes from Arabseed links.
+Downseed downloads movies and series from Arabseed to your phone.
 
-## Features
+Search for a title, or paste a link. Pick the quality. The file is saved where you choose.
 
-- Choose a download quality for each episode.
-- Review the selected file count and known download size before adding files.
-- Download inside the app, with pause and resume controls.
-- Adjust concurrent downloads and connections per file.
-- Open arabseed.com from Home.
+## What it does
+
+- New name. The app is now Downseed. It was Arabseed Downloader.
+- Home screen with featured titles.
+- Movies and Series pages.
+- Categories with a year filter.
+- Search with a paste button.
+- Pick quality: manual, highest or lowest.
+- Pick a quality for each episode.
+- Season dropdown, select all or clear.
+- Scan status for each episode, with Retry.
+- Queue and Completed tabs.
+- Speed, percent and time left while downloading.
+- Drag to reorder the queue.
+- Each card shows its state and why it failed.
+- Failed downloads retry on their own.
+- Stopped downloads resume where they stopped.
+- Busy server: the app waits and tries again.
+- Connections adjust to the server speed.
+- Expired links are renewed.
+- Choose the save folder. Each series gets its own folder.
+- Files appear when they are complete.
+- Arabic and English, right to left. Arabic is the default.
+- Update inside Settings.
 
 ## Requirements
 
-Android 8.0 or later.
+Android 8.0 or newer.
 
-## Downloads and updates
+## Install
 
-This repository is reserved for Android APK releases, checksums and update metadata. Application source code and signing keys are not included.
+Download the APK from Releases and open it. Android will ask you to allow installs from this source the first time.
 
-APK files and release notes are available in the repository’s Releases section.
+New versions install over the old one. Your downloads and settings stay.
 
-## Testing status
+Android may show a Play Protect warning for apps installed outside Play Store. Do not turn Play Protect off.
 
-The app is being prepared for personal testing. Google Play Protect has shown a harmful-app warning; its cause has not been confirmed. Do not disable Play Protect or bypass its warning.
+## Updates
+
+The app reads `update.json` from this repository. When a new version is out, Settings offers the download.
+
+## About this repository
+
+This repository has the APK and `update.json` only. The source code is not here.
+
+## Notes
+
+- Downseed is a downloader. Use it for content you have the right to download.
+- Not affiliated with Arabseed.
