@@ -1,16 +1,17 @@
 {
-  "latest_version": "0.1.6",
-  "min_supported_version": "0.1.5",
-  "apk_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/download/v0.1.6/1-downseed-0.1.6-release.apk",
-  "sha256": "cb59fdefb6efb287511862db70859ef66e7200d7a43de0b03a522fcee2519dc9",
-  "release_notes": [
-    "New name: Downseed.",
-    "New look: Home with featured titles, Movies and Series pages, categories with a year filter.",
-    "Quality: manual, highest or lowest, and a quality for each episode.",
-    "Downloads: Queue and Completed tabs, speed and time left, drag to reorder.",
-    "Reliability: automatic retry, resume, busy server waiting, renewed links.",
-    "Arabic and English, right to left.",
-    "Update inside Settings."
-  ],
-  "changelog_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/tag/v0.1.6"
+ "latest_version": "0.1.13",
+ "min_supported_version": "0.1.5",
+ "apk_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/download/v0.1.13/1-downseed-0.1.13-release.apk",
+ "sha256": "816cebaf976db084b87aa9511e48b31358c34e2ba8b7c6abbf8ef7ca2bd737dc",
+ "release_notes": [
+  "رسائل فشل التحميل بصياغتنا وبالعربي، مش نص الاستثناء.",
+  "«الملف اتغيّر على السيرفر» بقت رسالة واضحة.",
+  "رسالة 416 مبقى تظهر إلا لما التحميل يكمّل من نص.",
+  "تصحيح إعادة المحاولة لو التطبيق اتقفل في نص التحميل.",
+  "صف التحميل الفاشل بيعرض السبب كامل.",
+  "شيت الإلغاء: «إلغاء التحميل» و«خليه».",
+  "اللي لسه وحش: لينك منتهي أو سيرفر بيرفض الأجزاء ممكن يرجّعك للبداية أو لرسالة 416.",
+  "اللي لسه وحش: حلقة خلصت جوه مجلد مسلسل مش بتتحذف من صفها."
+ ],
+ "changelog_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/tag/v0.1.13"
 }
