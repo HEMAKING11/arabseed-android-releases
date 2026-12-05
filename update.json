@@ -1,17 +1,14 @@
 {
- "latest_version": "0.1.13",
+ "latest_version": "0.1.14",
  "min_supported_version": "0.1.5",
- "apk_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/download/v0.1.13/1-downseed-0.1.13-release.apk",
- "sha256": "816cebaf976db084b87aa9511e48b31358c34e2ba8b7c6abbf8ef7ca2bd737dc",
+ "apk_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/download/v0.1.14/1-downseed-0.1.14-release.apk",
+ "sha256": "b7050705b918efc9dba8def1decd8a44224e66391ee56788526d4523afc2a1f9",
  "release_notes": [
-  "رسائل فشل التحميل بصياغتنا وبالعربي، مش نص الاستثناء.",
-  "«الملف اتغيّر على السيرفر» بقت رسالة واضحة.",
-  "رسالة 416 مبقى تظهر إلا لما التحميل يكمّل من نص.",
-  "تصحيح إعادة المحاولة لو التطبيق اتقفل في نص التحميل.",
-  "صف التحميل الفاشل بيعرض السبب كامل.",
-  "شيت الإلغاء: «إلغاء التحميل» و«خليه».",
-  "اللي لسه وحش: لينك منتهي أو سيرفر بيرفض الأجزاء ممكن يرجّعك للبداية أو لرسالة 416.",
-  "اللي لسه وحش: حلقة خلصت جوه مجلد مسلسل مش بتتحذف من صفها."
+  "لينك منتهي أو 416: التطبيق بيقرأ الصفحة ويجيب لينك جديد ويبدأ، بدل رسالة HTTP خام.",
+  "حلقة خلصت جوه مجلد مسلسل بقى ليها شيت، والحذف بيوصل لملفها.",
+  "إعادة محاولة مش قادرة تبدأ مبقتش تسيب ملف فاضي.",
+  "403 بقى بيتعامل كأن اللينك انتهت صلاحيته: قراءة صفحة واحدة ولينك جديد.",
+  "مفيش حاجة متجرّبة على جهاز؛ التحقق بالاختبارات."
  ],
- "changelog_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/tag/v0.1.13"
+ "changelog_url": "https://github.com/HEMAKING11/arabseed-android-releases/releases/tag/v0.1.14"
 }
